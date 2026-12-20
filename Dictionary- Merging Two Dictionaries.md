@@ -11,8 +11,20 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
-
+```
+d1=eval(input())
+d2=eval(input())
+def merge(d1,d2):
+   d1.update(d2)
+   print(d1)
+merge(d1,d2)
+```
 ## Output
+```
+1:10,2:20,3:30}
+{5:50,2:"two"}
+{1: 10, 2: 'two', 3: 30, 5: 50}
+```
 
 ## Result
+Thus, the Python program that merges two dictionaries and combines their key-value pairs has been executed successfully and the output is verified.
